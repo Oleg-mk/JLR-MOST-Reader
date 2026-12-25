@@ -25,8 +25,8 @@ after any change to the board: `check_all.py` fails while this folder does not m
 
 - 84.9 x 26.5 mm, 2 layers, FR-4 1.6 mm,
   35 um (1 oz) copper on both sides; it slides into a 30x30x1.5 aluminium square tube (27.0 inside).
-- Tracks from 0.2 mm, clearance 0.15 mm; 75 vias of 0.6/0.3 mm.
-- Smallest hole 0.3 mm; 107 plated and 9 non-plated holes; no slots.
+- Tracks from 0.2 mm, clearance 0.15 mm; 85 vias of 0.6/0.3 mm, 0.5/0.3 mm.
+- Smallest hole 0.3 mm; 117 plated and 9 non-plated holes; no slots.
 - Solder mask and silkscreen on both sides.
 - Surface finish ENIG: flat pads for U4 (VSSOP-8, 0.5 mm pitch) and the exposed pads of U5
   (WSON-6, 2 x 2 mm) and U6 (HSOP-8).
@@ -55,7 +55,7 @@ after any change to the board: `check_all.py` fails while this folder does not m
    mask with white silkscreen, and the number of boards (10 to start).
 2. **Assembly.** Bottom side, "Confirm parts placement" on. No part is consigned.
 3. **BOM and CPL.** Upload `most_reader_v2-bom-jlcpcb.csv` and `most_reader_v2-cpl-jlcpcb.csv`: 30 lines,
-   30 LCSC parts, 52 parts a board, all on the bottom. The parts are v1.0's, R44's 68 ohm, C27592,
+   30 LCSC parts, 53 parts a board, all on the bottom. The parts are v1.0's, R44's 68 ohm, C27592,
    and C45's 47u 63V 8 x 10, C165628.
    JLCPCB shows the stock on upload; a part it holds too few of is bought from LCSC on the same
    BOM page.

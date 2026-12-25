@@ -207,7 +207,7 @@ v1.0 (`reader_hw/`) is a flat 77.5 x 55.6 mm board with mounting holes.
 2. **Order the boards** from JLCPCB. Everything is in `reader_hw2/fab/`.
    - Board: `most_reader_v2-gerbers.zip`. 2 layers, 1.6 mm, 1 oz, ENIG; U4, U5 and U6 need flat pads.
    - Assembly: the bottom side only, with `most_reader_v2-bom-jlcpcb.csv` and
-     `most_reader_v2-cpl-jlcpcb.csv`. That is 30 lines and 52 parts, every one with its LCSC number.
+     `most_reader_v2-cpl-jlcpcb.csv`. That is 30 lines and 53 parts, every one with its LCSC number.
    - In their placement preview, check pin 1 of U1, U3, U4, U5 and U6, and the polarity of D1, D2,
      D3, C44, C45 and C63.
 3. **Buy the hand-soldered parts:**

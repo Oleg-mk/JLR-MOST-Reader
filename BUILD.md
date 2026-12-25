@@ -65,7 +65,7 @@ model of the board in the tube (`check_fit.py`). Don't edit them by hand.
 2. **Assembly:** the **bottom** side only, with "Confirm parts placement" on and no parts of your
    own.
 3. **BOM and CPL:** upload `most_reader_v2-bom-jlcpcb.csv` and `most_reader_v2-cpl-jlcpcb.csv`.
-   That is 30 lines, every one with an LCSC number, and 52 parts a board. JLCPCB shows the stock
+   That is 30 lines, every one with an LCSC number, and 53 parts a board. JLCPCB shows the stock
    at once; buy anything missing from LCSC on the same page.
 4. **Check the placement before paying.** JLCPCB shows the bottom side as seen from below. Check:
    - pin 1 of U1, U3 (SOT-353), U4 (VSSOP-8), U5 (WSON-6) and U6 (HSOP-8);
@@ -73,7 +73,7 @@ model of the board in the tube (`check_fit.py`). Don't edit them by hand.
 
    **How the rotations were set:** a bottom-side part's rotation is 180° minus its KiCad angle,
    plus the part's own turn in its LCSC footprint: 180° for SOT-353, 270° for U4 and U6, 0° for
-   the rest. The kicad-jlcpcb-tools plugin computes it the same way, and all 52 parts were checked
+   the rest. The kicad-jlcpcb-tools plugin computes it the same way, and all 53 parts were checked
    against their pads. In the preview, U4's pin-1 dot must sit on the board's pin-1 mark, and every
    electrolytic's "+" on the "+" of the silkscreen.
 
@@ -136,7 +136,7 @@ The holes are made for exactly these parts; look-alikes may not fit.
     hold the reader in the car: 4.2 mm self-tapping (DIN 7981) or M4, heads no larger than 8.2 mm.
 - **Fixing the caps:** one M2 x 6 self-tapping screw per cap. Drill a 2.2 mm hole in the tube's
   wall, and drill the block 1.6 mm at assembly.
-  - Ring cap: in the tube's floor, 4.2 mm from its end, on the axis. The screw goes through the
+  - Ring cap: in the tube's floor, 4.0 mm from its end, on the axis. The screw goes through the
     5.0 mm hole in its saddle, and the head hides within the saddle's thickness.
   - Far cap: in the tube's top, 3.0 mm from its end, on the axis.
 - **The tube's ground, by J4:**

@@ -1,6 +1,7 @@
-# reader_hw2 - reader v2.0: v1.0's circuit plus two resistors, a board for a tube
+# reader_hw2 - reader v2.0: v1.0's circuit plus two resistors and a capacitor, a board for a tube
 
-v2.0 is v1.0's electronics, plus two series resistors (R43, R44, below) and a smaller C45, on a board that slides
+v2.0 is v1.0's electronics, plus two series resistors (R43, R44, below), a smaller C45 and a second 2u2 on
+3V3_AON (C86), on a board that slides
 into a square aluminium tube with two end caps: a 30x30x1.5 tube (27.0 inside), a board 26.5 mm
 wide, the module's own USB-C in the far end cap with no extension cable. v1.0 (`reader_hw`) is
 not touched.
@@ -12,6 +13,7 @@ python reader_hw2/gen_reader2.py               the sheet, the libraries, the foo
 "%LOCALAPPDATA%\Programs\KiCad\10.0\bin\python.exe" reader_hw2\check_fit.py
                                                the board in the tube: heights, corners, leads, the caps
 python tools/check_v2_circuit.py               v2.0's circuit equals v1.0's once R43, R44 are shorted
+                                               and C86 is taken out
 python tools/check_board.py reader_hw2/most_reader_v2.kicad_pcb
                                                DRC with the parity check, the silkscreen minimums
 python reader_hw2/make_fab.py                  the manufacturing package in fab/: JLCPCB, SMD on the bottom
@@ -46,9 +48,11 @@ changes what describes the board and adds two resistors:
 - C45 47u 63V in 8 x 10 instead of 100u in 10 x 10.5. The bulk capacitance on
   VBAT_P drops from 200 to 147 uF, 9.6 times the 15.3 uF of ceramics there (13 before): still
   enough to damp the harness against them.
+- C86, a second 2u2 from 3V3_AON to GND, by U1. On the board the bypass supply has the 2u2 C3 by
+  U4, the 100n C8 at U5's output, the 100n C17 at U1 and C86 beside it.
 
-`tools/check_v2_circuit.py` compares both sheets' netlists with R43 and R44 shorted out and C45's
-one change allowed: 58 parts, 63 nets, no other difference.
+`tools/check_v2_circuit.py` compares both sheets' netlists with R43 and R44 shorted out, C86 taken
+out and C45's one change allowed: 58 parts, 63 nets, no other difference.
 Since `tools/check_pins.py` holds v1.0's sheet to the gateware's `.cst`, the gateware and the
 bitstream in `kit/2_fpga` hold for v2.0 unchanged.
 
@@ -72,8 +76,8 @@ Both come from J1, not from the module:
 |---|---|---|
 | top | ring end | J1, its foot on the edge, its housing 3.6 mm past it |
 | top | x 31..85 | M1 along the tube, its USB-C on the far edge (2 mm past it, into the cap's cut-out) |
-| bottom | under J1, x 10..22 | the FOT's supply filters on J1's pins; U4 with its RC; R1, U1 and R43 at RXD, R2 at TXD |
-| bottom | x 21..37 | U5 with C46 and C3 behind J1; the bulk capacitor C44 with C47; U3 and R44 (/WAKE between its pads) |
+| bottom | under J1, x 10..23 | the FOT's supply filters on J1's pins; U4 with its RC and C3; U5 with C46 and C8; U1 with C17 and C86, R1 and R43 at RXD, R2 at TXD |
+| bottom | x 27..37 | the bulk capacitor C44 with C47; U3 and R44 (/WAKE between its pads) |
 | bottom | x 34..58 | U6 with C4, C82, C2, R31, C6 and the divider R4, R5; L1 and C7 for 5V_SW; C45, C43, C1, C84 on the VBAT_P bus |
 | bottom | x 54..76 | the input from J4: L2, D1, D2, F1, C83; at the module's 5 V pin C63, C85, D3; R28, C31, C32 for J6 |
 | bottom | far end | J4 (power) under the module's pins 1..4, J6 (TOSLINK) beside it |
@@ -82,8 +86,8 @@ Nothing but J1 and M1 is on top: the module's own parts (DC-DC, LDOs, crystals, 
 fill the 2.5 mm under it.
 
 Two lines run long, each from a buffer through a series resistor right after it: RX_IN from U3
-through R44 (68 ohm) to the FPGA's pin 27 (module pad 8), 40 mm, and RX_BUF from U1 through R43
-(33 ohm) to U3, R2 and U4, 20, 29 and 32 mm. VBAT_P comes from J4 through L2 along the bus at y 11
+through R44 (68 ohm) to the FPGA's pin 27 (module pad 8), 37.5 mm, and RX_BUF from U1 through R43
+(33 ohm) to U3, R2 and U4, 17, 27.5 and 29 mm. VBAT_P comes from J4 through L2 along the bus at y 11
 (C1, C43, C45) to U6's input caps and on to C44 and U5; /WAKE runs from U4 to U6, 3V3_SW from pad 7
 to J6 and back along the bottom edge to U3.
 
@@ -151,13 +155,12 @@ the ground plane; underneath:
 - the module's header cut to nine pins; the freed rows carry RX_IN and 3V3_SW;
 - the far end: D3 lying, SPDIF between its pads; 3V3_SW from pin 7 between F1's and R28's pads to
   C31, C32 and J6, and from J6 down to the line under the module;
-- /WAKE and RX_BUF straight across, from the top edge to their runs at x 25.5 and 25.05.
+- /WAKE and RX_BUF straight across, from the top edge to their runs at x 25.1 and 24.5.
 
-496 mm of copper, 75 vias; on the top only two jumpers, RX_IN over the C44 link (1.65 mm) and
-VBAT_P over RX_BUF and /WAKE (1.75 mm); the top pour in one piece. DRC 0, no difference from the
-sheet, nothing unconnected; no track runs over a pad of its own net without ending in it, no via
-sits in a pad, no bend is acute. The series resistors' value depends on the line's impedance, not
-on its length.
+485 mm of copper, 85 vias; on the top only two jumpers, RX_IN over the C44 link (1.5 mm) and
+VBAT_P over RX_BUF and /WAKE (1.8 mm); the top pour in one piece. DRC 0, no difference from the
+sheet, nothing unconnected, no via in a pad. The series resistors' value depends on the line's
+impedance, not on its length.
 
 The sheet's test points TP6, TP7, TP9, TP10 are not on the board; the kit measures on C3
 (3V3_AON), C63 (5V_SW) and the module's pin 7 (3V3_SW).
@@ -168,7 +171,7 @@ The sheet's test points TP6, TP7, TP9, TP10 are not on the board; the kit measur
 BOMs and JLCPCB's CPL for the bottom side, the schematic and two assembly drawings (the bottom seen
 from below, the top). A bottom part's rotation for JLCPCB is the angle at which it is seen from
 below, 180 minus KiCad's, plus the part's own turn from v1.0's table; checked against the pads of
-all 52 parts. `tools/make_kit.py --v2 DIR` writes the kit: 1_boards from `fab/` with the README in
+all 53 parts. `tools/make_kit.py --v2 DIR` writes the kit: 1_boards from `fab/` with the README in
 `kit/1_boards`, the README in `kit/`, and v1.0's 2_fpga and 3_laptop.
 
 ## The end caps: gen_caps.py
@@ -183,7 +186,7 @@ README.
 - Every opening is its part plus 0.25 mm a side; no wall is thinner than 1.2 mm (three lines of a
   0.4 mm nozzle). J6's body and J4's face share one opening: the web between two would be 0.4 mm.
 - The ring cap's block carries the board's underside at 11.47 mm and ends 1.0 mm before the first
-  part underneath (8.5 mm into the tube); it stays 2.0 mm off J1's soldered action pins, and a slot
+  part underneath (8.0 mm into the tube); it stays 2.0 mm off J1's soldered action pins, and a slot
   along it, open to the inside, lets J1's peg through while the cap slides on under the board.
 - The far cap's block sits over the module's end, 0.5 mm above the USB-C.
 - Under the tube each flange runs on into a saddle:

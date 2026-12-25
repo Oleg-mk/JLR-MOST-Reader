@@ -26,11 +26,11 @@
 <text x="125.80" y="115.00" font-size="2.6" text-anchor="middle" fill="black" stroke="none" transform="rotate(-90 125.80 115.00)">3.0</text>
 <text x="16.00" y="142.00" font-size="3.0" text-anchor="start" font-weight="bold" fill="black" stroke="none">Розміри: u, v від зовнішніх країв фланця, w від зовнішньої грані</text>
 <text x="16.00" y="147.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">корпус J1: u 2.35…28.35 (26.00), v 14.77…28.07 (13.30)</text>
-<text x="16.00" y="152.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">блок під платою (пунктир, всередину на 8.5): u 5.20…24.80, v 1.55…12.97</text>
+<text x="16.00" y="152.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">блок під платою (пунктир, всередину на 8.0): u 5.20…24.80, v 1.55…12.97</text>
 <text x="16.00" y="157.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">паз під фіксатор J1 уздовж блока: u 18.70…21.50, від v 10.57 до верху блока</text>
 <text x="16.00" y="162.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">сідло: u -10.00…40.00, v -3.00…0.00, w 0…11.00</text>
 <text x="16.00" y="167.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">отвори у вухах: Ø4.2, u -5.00 і 35.00, w 6.50</text>
-<text x="16.00" y="172.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">під голову саморіза кришки: Ø5.0, u 15.00, w 6.25</text>
+<text x="16.00" y="172.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">під голову саморіза кришки: Ø5.0, u 15.00, w 6.00</text>
 <text x="16.00" y="182.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">вигляд знизу (зовнішня грань — угорі)</text>
 <path d="M22.00,186.00 L122.00,186.00 L122.00,208.00 L22.00,208.00 Z" stroke-width="0.5"/>
 <path d="M42.00,208.00 L42.00,190.00 L102.00,190.00 L102.00,208.00" stroke-width="0.2" stroke-dasharray="1.5,1"/>
@@ -38,18 +38,18 @@
 <text x="32.00" y="206.40" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø4.2</text>
 <circle cx="112.00" cy="199.00" r="4.20" stroke-width="0.4"/>
 <text x="112.00" y="206.40" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø4.2</text>
-<circle cx="72.00" cy="198.50" r="5.00" stroke-width="0.4"/>
-<text x="72.00" y="206.70" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø5.0</text>
+<circle cx="72.00" cy="198.00" r="5.00" stroke-width="0.4"/>
+<text x="72.00" y="206.20" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø5.0</text>
 <line x1="125.00" y1="186.00" x2="125.00" y2="208.00" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="126.20" y="198.00" font-size="2.6" text-anchor="start" font-weight="normal" fill="black" stroke="none">11.0</text>
 <text x="136.00" y="41.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">розріз уздовж труби (всередину — праворуч)</text>
-<path d="M136.00,118.00 L143.50,118.00 L143.50,112.00 L140.00,112.00 L140.00,82.46 L136.00,82.46 Z" stroke-width="0.5"/>
-<path d="M153.50,118.00 L158.00,118.00 L158.00,112.00 L153.50,112.00 Z" stroke-width="0.5"/>
+<path d="M136.00,118.00 L143.00,118.00 L143.00,112.00 L140.00,112.00 L140.00,82.46 L136.00,82.46 Z" stroke-width="0.5"/>
+<path d="M153.00,118.00 L158.00,118.00 L158.00,112.00 L153.00,112.00 Z" stroke-width="0.5"/>
 <path d="M136.00,55.86 L140.00,55.86 L140.00,52.00 L136.00,52.00 Z" stroke-width="0.5"/>
 <text x="134.50" y="69.16" font-size="2.4" text-anchor="end" font-weight="normal" fill="black" stroke="none">виріз</text>
-<path d="M140.00,108.90 L157.00,108.90 L157.00,86.06 L140.00,86.06 Z" stroke-width="0.5"/>
-<line x1="140.00" y1="82.06" x2="157.00" y2="82.06" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="148.50" y="80.86" font-size="2.6" text-anchor="middle" font-weight="normal" fill="black" stroke="none">8.5</text>
+<path d="M140.00,108.90 L156.00,108.90 L156.00,86.06 L140.00,86.06 Z" stroke-width="0.5"/>
+<line x1="140.00" y1="82.06" x2="156.00" y2="82.06" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="148.00" y="80.86" font-size="2.6" text-anchor="middle" font-weight="normal" fill="black" stroke="none">8.0</text>
 <line x1="136.00" y1="122.00" x2="140.00" y2="122.00" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="138.00" y="120.80" font-size="2.6" text-anchor="middle" font-weight="normal" fill="black" stroke="none">2.0</text>
 <line x1="136.00" y1="129.00" x2="158.00" y2="129.00" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
@@ -121,7 +121,7 @@
 <text x="12.00" y="246.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Стінки не тонші 1.2 мм. Фланець 2.0 мм лягає на торець труби, плата впирається в нього торцем.</text>
 <text x="12.00" y="251.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Труба 30×30×1.5, довжина 84.9 +0.2/−0 мм, торці рівні й без задирок: плата між фланцями.</text>
 <text x="12.00" y="256.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Фіксація: по одному саморізу M2×6 на кришку. Отвір Ø2.2 у стінці труби, у блок свердлити Ø1.6 при складанні:</text>
-<text x="12.00" y="261.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">  кільцева — у дні труби, крізь отвір у сідлі, 4.2 мм від торця, по осі; дальня — у стелі труби, 3.0 мм від торця, по осі.</text>
+<text x="12.00" y="261.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">  кільцева — у дні труби, крізь отвір у сідлі, 4.0 мм від торця, по осі; дальня — у стелі труби, 3.0 мм від торця, по осі.</text>
 <text x="12.00" y="266.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Кільцеву кришку надягати після плати: паз у блоці пропускає фіксатор J1, блок стає під плату.</text>
 <text x="12.00" y="271.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Кріплення в машині: труба лежить на двох сідлах; чотири гвинти крізь вуха — саморізи 4.2 мм (DIN 7981) або M4,</text>
 <text x="12.00" y="276.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">  голова не більша за 8.2 мм. Сідло друкується разом із кришкою, стінкою від столу; отвори у вухах горизонтальні.</text>

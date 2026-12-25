@@ -1,7 +1,7 @@
 "Refs","Value","Footprint","Qty"
 "C1","10u 100V","Capacitor_SMD:C_1210_3225Metric","1"
 "C2,C43,C46,C47,C82,C83,C84","100n 100V","Capacitor_SMD:C_0603_1608Metric","7"
-"C3","2u2","Capacitor_SMD:C_0603_1608Metric","1"
+"C3,C86","2u2","Capacitor_SMD:C_0603_1608Metric","2"
 "C4","4u7 100V","Capacitor_SMD:C_1210_3225Metric","1"
 "C6,C8,C10,C12,C17,C19,C31,C64,C85","100n","Capacitor_SMD:C_0603_1608Metric","9"
 "C7","47u 10V","Capacitor_SMD:C_1210_3225Metric","1"

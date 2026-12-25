@@ -38,12 +38,12 @@ from its bottom edge, w from its outer face into the tube:
 | Cap | What | u | v |
 |---|---|---|---|
 | ring_cap | J1's housing | 2.35..28.35 | 14.77..28.07 |
-| ring_cap | block under the board, 8.5 into the tube | 5.20..24.80 | 1.55..12.97 |
+| ring_cap | block under the board, 8.0 into the tube | 5.20..24.80 | 1.55..12.97 |
 | ring_cap | the slot along the block for J1's peg | 18.70..21.50 | from 10.57 up |
 | ring_cap | the saddle, w 0..11.0 | -10.00..40.00 | -3.00..0.00 |
 | ring_cap | ear hole, 4.2 mm, at w 6.50 | -5.00 | through the saddle |
 | ring_cap | ear hole, 4.2 mm, at w 6.50 | 35.00 | through the saddle |
-| ring_cap | the cap screw's head, 5.0 mm, at w 6.25 | 15.00 | through the saddle |
+| ring_cap | the cap screw's head, 5.0 mm, at w 6.00 | 15.00 | through the saddle |
 | far_cap | USB-C | 10.28..19.72 | 18.42..22.18 |
 | far_cap | J6's body and J4's face | 5.90..26.60 | 2.72..13.22 |
 | far_cap | block over the module, 6.0 into the tube | 2.60..27.40 | 22.43..28.35 |
@@ -57,7 +57,7 @@ from its bottom edge, w from its outer face into the tube:
   face on the bed, no supports.
 - One self-tapping M2 x 6 screw per cap, a 2.2 mm hole in the tube's wall, the block drilled 1.6 mm
   through it at assembly (the ring cap's through the hole in its saddle):
-  - ring_cap: through the tube's floor, 4.2 mm from its end, on the axis
+  - ring_cap: through the tube's floor, 4.0 mm from its end, on the axis
   - far_cap: through the tube's top, 3.0 mm from its end, on the axis
 - In the car: the tube's floor down on the two saddles, four screws through the ears.
 - The ring cap goes on after the board is in: its block slides under the board, J1's peg through

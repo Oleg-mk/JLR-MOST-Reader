@@ -26,11 +26,11 @@
 <text x="125.80" y="115.00" font-size="2.6" text-anchor="middle" fill="black" stroke="none" transform="rotate(-90 125.80 115.00)">3.0</text>
 <text x="16.00" y="142.00" font-size="3.0" text-anchor="start" font-weight="bold" fill="black" stroke="none">Sizes: u, v from the flange's outer edges, w from its outer face</text>
 <text x="16.00" y="147.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">J1's housing: u 2.35…28.35 (26.00), v 14.77…28.07 (13.30)</text>
-<text x="16.00" y="152.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">block under the board (dashed, 8.5 into the tube): u 5.20…24.80, v 1.55…12.97</text>
+<text x="16.00" y="152.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">block under the board (dashed, 8.0 into the tube): u 5.20…24.80, v 1.55…12.97</text>
 <text x="16.00" y="157.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">slot for J1's peg along the block: u 18.70…21.50, from v 10.57 to the block's top</text>
 <text x="16.00" y="162.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">saddle: u -10.00…40.00, v -3.00…0.00, w 0…11.00</text>
 <text x="16.00" y="167.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">ear holes: Ø4.2, u -5.00 and 35.00, w 6.50</text>
-<text x="16.00" y="172.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">the cap screw's head: Ø5.0, u 15.00, w 6.25</text>
+<text x="16.00" y="172.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="black" stroke="none">the cap screw's head: Ø5.0, u 15.00, w 6.00</text>
 <text x="16.00" y="182.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">seen from below (the outer face at the top)</text>
 <path d="M22.00,186.00 L122.00,186.00 L122.00,208.00 L22.00,208.00 Z" stroke-width="0.5"/>
 <path d="M42.00,208.00 L42.00,190.00 L102.00,190.00 L102.00,208.00" stroke-width="0.2" stroke-dasharray="1.5,1"/>
@@ -38,18 +38,18 @@
 <text x="32.00" y="206.40" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø4.2</text>
 <circle cx="112.00" cy="199.00" r="4.20" stroke-width="0.4"/>
 <text x="112.00" y="206.40" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø4.2</text>
-<circle cx="72.00" cy="198.50" r="5.00" stroke-width="0.4"/>
-<text x="72.00" y="206.70" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø5.0</text>
+<circle cx="72.00" cy="198.00" r="5.00" stroke-width="0.4"/>
+<text x="72.00" y="206.20" font-size="2.4" text-anchor="middle" font-weight="normal" fill="black" stroke="none">Ø5.0</text>
 <line x1="125.00" y1="186.00" x2="125.00" y2="208.00" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="126.20" y="198.00" font-size="2.6" text-anchor="start" font-weight="normal" fill="black" stroke="none">11.0</text>
 <text x="136.00" y="41.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">section along the tube (inside to the right)</text>
-<path d="M136.00,118.00 L143.50,118.00 L143.50,112.00 L140.00,112.00 L140.00,82.46 L136.00,82.46 Z" stroke-width="0.5"/>
-<path d="M153.50,118.00 L158.00,118.00 L158.00,112.00 L153.50,112.00 Z" stroke-width="0.5"/>
+<path d="M136.00,118.00 L143.00,118.00 L143.00,112.00 L140.00,112.00 L140.00,82.46 L136.00,82.46 Z" stroke-width="0.5"/>
+<path d="M153.00,118.00 L158.00,118.00 L158.00,112.00 L153.00,112.00 Z" stroke-width="0.5"/>
 <path d="M136.00,55.86 L140.00,55.86 L140.00,52.00 L136.00,52.00 Z" stroke-width="0.5"/>
 <text x="134.50" y="69.16" font-size="2.4" text-anchor="end" font-weight="normal" fill="black" stroke="none">opening</text>
-<path d="M140.00,108.90 L157.00,108.90 L157.00,86.06 L140.00,86.06 Z" stroke-width="0.5"/>
-<line x1="140.00" y1="82.06" x2="157.00" y2="82.06" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="148.50" y="80.86" font-size="2.6" text-anchor="middle" font-weight="normal" fill="black" stroke="none">8.5</text>
+<path d="M140.00,108.90 L156.00,108.90 L156.00,86.06 L140.00,86.06 Z" stroke-width="0.5"/>
+<line x1="140.00" y1="82.06" x2="156.00" y2="82.06" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="148.00" y="80.86" font-size="2.6" text-anchor="middle" font-weight="normal" fill="black" stroke="none">8.0</text>
 <line x1="136.00" y1="122.00" x2="140.00" y2="122.00" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="138.00" y="120.80" font-size="2.6" text-anchor="middle" font-weight="normal" fill="black" stroke="none">2.0</text>
 <line x1="136.00" y1="129.00" x2="158.00" y2="129.00" stroke-width="0.18" marker-start="url(#a)" marker-end="url(#a)"/>
@@ -121,7 +121,7 @@
 <text x="12.00" y="246.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">No wall thinner than 1.2 mm. The 2.0 mm flange sits on the tube's end, the board's end butts against it.</text>
 <text x="12.00" y="251.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Tube 30×30×1.5, 84.9 +0.2/−0 mm long, its ends square and deburred: the board fits between the flanges.</text>
 <text x="12.00" y="256.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Fixing: one M2×6 self-tapping screw a cap. A Ø2.2 hole in the tube's wall, Ø1.6 drilled into the block at assembly:</text>
-<text x="12.00" y="261.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">  ring cap: in the tube's floor, through the hole in the saddle, 4.2 mm from the end, on the axis; far cap: in the tube's top, 3.0 mm from the end, on the axis.</text>
+<text x="12.00" y="261.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">  ring cap: in the tube's floor, through the hole in the saddle, 4.0 mm from the end, on the axis; far cap: in the tube's top, 3.0 mm from the end, on the axis.</text>
 <text x="12.00" y="266.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Fit the ring cap after the board: the slot in its block lets J1's peg through, the block goes under the board.</text>
 <text x="12.00" y="271.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">Mounting in the car: the tube rests on the two saddles; four screws through the ears, 4.2 mm self-tapping</text>
 <text x="12.00" y="276.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="black" stroke="none">  (DIN 7981) or M4, heads up to 8.2 mm. The saddle prints with the cap, a wall from the bed; the ear holes lie horizontal.</text>
